@@ -1,6 +1,7 @@
 # ArtGuard – Intelligent Artwork Protection Monitor
 
 Projeto I – 2026/2027 – DEEC, Universidade de Coimbra
+
 Student: Yuanyi Jiang – 2024189848 – PL5 (individual project)
 
 ArtGuard protects an artwork in an exhibition room. It detects visitors who get
